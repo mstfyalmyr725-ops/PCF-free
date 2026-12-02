@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07070c">
+<title>PCF — استوديو الإبداع المجاني: صور وموشن جرافيك بالذكاء الاصطناعي</title>
+<meta name="description" content="PCF استوديو عربي مجاني: ولّد صوراً بالذكاء الاصطناعي، وصمّم فيديوهات موشن جرافيك من قوالب جاهزة، واسأل مساعد PCF.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- ===== الشريط العلوي ===== -->
+<header class="top">
+  <a class="brand" href="#home" data-go="home" aria-label="PCF الرئيسية">
+    <img src="./logo.svg" alt="" width="36" height="36" class="brand-mark">
+    <span class="brand-txt"><b>PCF</b><small>Photo · Creator · Free</small></span>
+  </a>
+  <nav class="desk-nav" id="deskNav" aria-label="الأقسام"></nav>
+  <div class="top-actions">
+    <button class="chip credit" data-go="prof" aria-label="رصيد الكريدتس"><span class="bolt">⚡</span><b id="crd">0</b></button>
+    <button class="chip who" data-go="prof" id="who">دخول</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== الرئيسية ===== -->
+<section id="home" class="page">
+  <div class="hero">
+    <div class="hero-logo reveal"><img src="./logo.svg" alt="شعار PCF" width="88" height="88"></div>
+    <span class="pill reveal">✨ مجاني بالكامل · بدون اشتراك</span>
+    <h1 class="reveal">استوديو الإبداع<br><span class="grad">العربي المجاني</span></h1>
+    <p class="lead reveal">ولّد صوراً بالذكاء الاصطناعي، صمّم فيديوهات موشن جرافيك من قوالب جاهزة، واسأل مساعد PCF — كل هذا من جوالك.</p>
+    <div class="hero-cta reveal">
+      <button class="btn" data-go="img">🎨 ابدأ بالصور</button>
+      <button class="btn ghost" data-go="motion">🎬 قوالب الموشن</button>
+    </div>
+    <div class="stats reveal">
+      <div><b>٥</b><span>نماذج صور</span></div>
+      <div><b>٨</b><span>قوالب موشن</span></div>
+      <div><b>١٠</b><span>كريدتس هدية</span></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <h2 class="sec-title reveal">كل اللي تحتاجه <span class="grad">بمكان واحد</span></h2>
+  <div class="features">
+    <button class="feat reveal" data-go="img"><span class="ico">🎨</span><b>استوديو الصور</b><p>٥ نماذج ذكاء اصطناعي و١٠ أنماط فنية. اكتب فكرتك وخذ صورة.</p><em>١ كريدت للصورة ←</em></button>
+    <button class="feat reveal" data-go="motion"><span class="ico">🎬</span><b>موشن جرافيك</b><p>قوالب فيديو متحركة مع موسيقى. غيّر النص والألوان ونزّل الفيديو.</p><em>مجاني بدون كريدتس ←</em></button>
+    <button class="feat reveal" data-go="ai"><span class="ico">🤖</span><b>مساعد PCF</b><p>يحسّن وصفك، يقترح أفكار، ويجاوب على أسئلتك بالعربي.</p><em>مجاني ←</em></button>
+    <button class="feat reveal" data-go="crs"><span class="ico">🎓</span><b>كورسات وأكواد</b><p>تعلّم كتابة الأوامر، وفعّل أكواد تعطيك كريدتس إضافية.</p><em>اكسب كريدتس ←</em></button>
+  </div>
+
+  <h2 class="sec-title reveal">كيف يشتغل؟</h2>
+  <ol class="steps">
+    <li class="reveal"><span>١</span><div><b>أنشئ حساباً</b><p>سجّل ببريدك الإلكتروني وكلمة مرور، وأكمل تأكيد البريد إذا طُلب منك.</p></div></li>
+    <li class="reveal"><span>٢</span><div><b>اكتب فكرتك</b><p>بالعربي أو الإنجليزي، والمساعد يحسّنها لك.</p></div></li>
+    <li class="reveal"><span>٣</span><div><b>نزّل وشارك</b><p>صورة أو فيديو موشن جاهز للنشر على تيك توك وإنستغرام.</p></div></li>
+  </ol>
+
+  <div class="cta-card reveal">
+    <div><b>انشر فيديو عن PCF واكسب ⚡</b><p>كل ١٠٠٠ مشاهدة = ٥٠ كريدت مجانية.</p></div>
+    <button class="btn" data-go="prof">اعرف أكثر</button>
+  </div>
+</section>
+
+<!-- ===== استوديو الصور ===== -->
+<section id="img" class="page">
+  <div class="page-head">
+    <h1>استوديو <span class="grad">الصور</span></h1>
+    <p class="mu">اكتب وصف الصورة، اختر النموذج والنمط، واضغط ولّد.</p>
+  </div>
+
+  <div class="card studio">
+    <label class="lbl" for="pr">الوصف</label>
+    <div class="prompt-box">
+      <textarea id="pr" maxlength="450" placeholder="اوصف الصورة... مثال: قطة رائد فضاء على المريخ بإضاءة سينمائية"></textarea>
+      <div class="prompt-tools">
+        <button class="mini" id="enhance" type="button">🪄 حسّن وصفي</button>
+        <button class="mini" id="dice" type="button">🎲 فكرة عشوائية</button>
+        <span class="count" id="count">0/450</span>
+      </div>
+    </div>
+
+    <span class="lbl">النموذج</span>
+    <div class="models" id="models"></div>
+
+    <span class="lbl">النمط الفني</span>
+    <div class="styles" id="styles"></div>
+
+    <span class="lbl">المقاس</span>
+    <div class="sizes" id="sizes">
+      <button class="size on" data-v="1024x1024" type="button"><i class="r11"></i>مربع</button>
+      <button class="size" data-v="768x1344" type="button"><i class="r916"></i>طولي</button>
+      <button class="size" data-v="1344x768" type="button"><i class="r169"></i>عرضي</button>
+    </div>
+
+    <button class="btn big shine" id="genBtn" type="button">✨ ولّد الصورة <small>(١ كريدت)</small></button>
+    <p class="mu tiny center">الخصم يصير بأمان على السيرفر، ولو فشل التوليد يرجع لك الكريدت تلقائياً.</p>
+  </div>
+
+  <div class="results-head" id="resHead" hidden><b>صورك</b><span class="mu tiny">اضغط على الصورة لتكبيرها</span></div>
+  <div class="results" id="out"></div>
+
+  <h2 class="sec-title sm">💡 إلهام — اضغط لاستخدام الوصف</h2>
+  <div class="inspo" id="inspo"></div>
+</section>
+
+<!-- ===== الموشن جرافيك ===== -->
+<section id="motion" class="page">
+  <div class="page-head">
+    <h1>قوالب <span class="grad">موشن جرافيك</span></h1>
+    <p class="mu">اختر قالب، غيّر النص والألوان، ونزّل فيديو مع موسيقى. يشتغل على جهازك ومجاني بدون كريدتس.</p>
+  </div>
+  <div class="tpl-filters" id="tplFilters"></div>
+  <div class="tpl-grid" id="tplGrid"></div>
+
+  <div class="card soon">
+    <span class="ico">🎥</span>
+    <div><b>فيديو بالذكاء الاصطناعي — قريباً</b><p class="mu">تحويل الوصف أو الصورة إلى فيديو متحرك مع صوت. نختار الخدمة المجانية المناسبة في الخطوة الجاية.</p></div>
+  </div>
+</section>
+
+<!-- ===== المساعد ===== -->
+<section id="ai" class="page">
+  <div class="page-head">
+    <h1>مساعد <span class="grad">PCF</span></h1>
+    <p class="mu">مساعد ذكاء اصطناعي مجاني يساعدك تكتب أوامر أفضل وتطلع بأفكار.</p>
+  </div>
+  <div class="card chat-card">
+    <div id="chat" class="chat" aria-live="polite">
+      <div class="m bot">أهلاً! 👋 أنا مساعد PCF. اطلب مني فكرة لصورة، أو أحسّن لك وصف، أو اسألني أي شي عن الموقع.</div>
+    </div>
+    <div class="quick" id="quick"></div>
+    <form class="ask" id="askForm">
+      <input id="q" placeholder="اسأل PCF..." autocomplete="off">
+      <button class="btn send" aria-label="إرسال">↑</button>
+    </form>
+  </div>
+  <div class="card soon">
+    <span class="ico">🔌</span>
+    <div><b>MCP — قريباً</b><p class="mu">ربط PCF مع Claude و ChatGPT عشان تولّد صور من داخل المحادثة.</p></div>
+  </div>
+</section>
+
+<!-- ===== الكورسات ===== -->
+<section id="crs" class="page">
+  <div class="page-head">
+    <h1>كورسات <span class="grad">مجانية</span></h1>
+    <p class="mu">كل كورس مجاني. إذا دخلته وحطيت رابط (تعليق/متابعة)، ابعثلي وبرسل لك كود يفعّل لك كريدتس.</p>
+  </div>
+  <div class="courses">
+    <a class="course reveal" target="_blank" rel="noopener" href="https://learnprompting.org">
+      <span class="ico">✍️</span><b>أساسيات كتابة الأوامر (Prompts)</b><p class="mu">تعلّم كيف توصف الصورة بطريقة تخلي النتيجة أحلى.</p><em>فتح الكورس ↗</em>
+    </a>
+    <div class="course reveal">
+      <span class="ico">🎬</span><b>أساسيات الموشن جرافيك</b><p class="mu">الحركة، التوقيت، والألوان — جرّبها مباشرة في قوالب PCF.</p><button class="mini" data-go="motion">جرّب القوالب ←</button>
+    </div>
+  </div>
+  <div class="card">
+    <b class="card-title">🎟️ فعّل كود</b>
+    <p class="mu">اكتب الكود اللي وصلك (مثل PCF-AB12C).</p>
+    <div class="inline">
+      <input id="code" placeholder="PCF-XXXX" dir="ltr" autocapitalize="characters">
+      <button class="btn" id="redeemBtn" type="button">تفعيل</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== حسابي ===== -->
+<section id="prof" class="page">
+  <div class="page-head"><h1>حسابي</h1></div>
+  <div class="card profile" id="pbox"></div>
+  <div class="card">
+    <b class="card-title">🔄 كريدتساتك ما تخلص</b>
+    <p class="mu">كل يوم جديد ترجع كريدتساتك تلقائياً إلى ١٠ إذا نزلت عنها.</p>
+  </div>
+  <div class="card">
+    <b class="card-title">🖼️ أعمالي</b>
+    <div class="results" id="mine"><p class="mu">سجّل دخول لتشوف صورك.</p></div>
+  </div>
+  <div class="card">
+    <b class="card-title">⚡ كريدتس مجانية</b>
+    <p class="mu">انشر فيديو عن PCF: كل ١٠٠٠ مشاهدة = ٥٠ كريدت (نراجعها يدوياً). ضع رابط الفيديو:</p>
+    <input id="vl" type="url" dir="ltr" placeholder="https://...">
+    <input id="vv" type="number" inputmode="numeric" min="0" placeholder="عدد المشاهدات">
+    <button class="btn ghost" id="vidBtn" type="button">إرسال للمراجعة</button>
+  </div>
+  <div class="card">
+    <b class="card-title">💎 الاشتراك</b>
+    <p class="mu">الموقع مجاني حالياً. الاشتراك اختياري لاحقاً.</p>
+  </div>
+  <div class="card soon">
+    <span class="ico">🔐</span>
+    <div><b>الدخول بجوجل وجت هب والرقم — قريباً</b><p class="mu">حالياً الدخول بالإيميل فقط.</p></div>
+  </div>
+</section>
+
+<!-- ===== نحن ===== -->
+<section id="about" class="page">
+  <div class="page-head"><h1>نحن</h1></div>
+  <div class="card about">
+    <img src="./logo.svg" alt="" width="72" height="72">
+    <p class="quote">آسف، أنا طفل عمري ١٤ سنة. فكرت بصنع مشروع وأتمنى أن ينجح. 🌱</p>
+    <div class="acro">
+      <div><b>P</b><span>Photo</span><small>صورة</small></div>
+      <div><b>C</b><span>Creator</span><small>صانع</small></div>
+      <div><b>F</b><span>Free</span><small>مجاني</small></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <img src="./logo.svg" alt="" width="28" height="28">
+  <span>PCF © ٢٠٢٦ — صُنع بحب 💚</span>
+  <span class="links"><button data-go="crs">كورسات</button><button data-go="about">نحن</button></span>
+</footer>
+</main>
+
+<!-- شريط التنقل السفلي للجوال -->
+<nav class="tabbar" id="tabbar" aria-label="الأقسام"></nav>
+
+<!-- نافذة تسجيل الدخول -->
+<div class="modal" id="lg" role="dialog" aria-modal="true" aria-labelledby="lgTitle">
+  <div class="sheet">
+    <img src="./logo.svg" alt="" width="48" height="48" class="sheet-logo">
+    <b id="lgTitle" class="card-title">تسجيل الدخول</b>
+    <div id="st1">
+      <p class="mu">اكتب بريدك الإلكتروني وكلمة المرور (٦ أحرف أو أكثر).</p>
+      <input id="em" type="email" dir="ltr" autocomplete="email" placeholder="you@email.com">
+      <input id="otp" type="password" dir="ltr" autocomplete="current-password" minlength="6" placeholder="كلمة المرور">
+      <button class="btn" id="sendBtn" type="button">دخول</button>
+      <button class="btn ghost" id="verifyBtn" type="button">إنشاء حساب جديد</button>
+    </div>
+    <div id="onlineOnly" hidden>
+      <p class="mu">تسجيل الدخول وتوليد الصور واستخدام الكريدتس متاحة على الموقع المنشور.</p>
+      <a class="btn" href="https://motion-graphics-design.netlify.app/">فتح الموقع</a>
+    </div>
+    <button class="btn ghost" id="closeLg" type="button">إلغاء</button>
+    <p class="mu tiny center">قد يتطلب إنشاء الحساب تأكيد البريد الإلكتروني حسب إعدادات الخدمة</p>
+  </div>
+</div>
+
+<!-- محرر قوالب الموشن -->
+<div class="modal editor" id="editor" role="dialog" aria-modal="true" aria-labelledby="edTitle">
+  <div class="ed-wrap">
+    <div class="ed-head">
+      <b id="edTitle">القالب</b>
+      <button class="x" id="edClose" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="ed-body">
+      <div class="ed-stage">
+        <div class="stage-box" id="stageBox"><canvas id="stage"></canvas></div>
+        <div class="player">
+          <button class="mini" id="playBtn" type="button">⏸</button>
+          <input type="range" id="seek" min="0" max="1000" value="0" aria-label="الوقت">
+          <span class="tiny mu" id="tLabel">0.0s</span>
+        </div>
+      </div>
+      <div class="ed-ctrl">
+        <label class="lbl" for="fTitle">النص الرئيسي</label>
+        <input id="fTitle" maxlength="40">
+        <label class="lbl" for="fSub">النص الثانوي</label>
+        <input id="fSub" maxlength="60">
+        <span class="lbl">الألوان</span>
+        <div class="palettes" id="palettes"></div>
+        <div class="inline colors">
+          <label>لون ١ <input type="color" id="c1"></label>
+          <label>لون ٢ <input type="color" id="c2"></label>
+          <label>الخلفية <input type="color" id="c3"></label>
+        </div>
+        <span class="lbl">المقاس</span>
+        <div class="seg" id="ratio">
+          <button data-v="9:16" class="on" type="button">9:16 ستوري</button>
+          <button data-v="1:1" type="button">1:1 بوست</button>
+          <button data-v="16:9" type="button">16:9 يوتيوب</button>
+        </div>
+        <span class="lbl">المدة</span>
+        <div class="seg" id="dur">
+          <button data-v="5" type="button">٥ ث</button>
+          <button data-v="8" class="on" type="button">٨ ث</button>
+          <button data-v="12" type="button">١٢ ث</button>
+        </div>
+        <div class="inline opts">
+          <label class="check"><input type="checkbox" id="music" checked> 🎵 موسيقى</label>
+          <label class="file mini" id="imgPick" hidden>🖼️ صورة <input type="file" accept="image/*" id="fImg"></label>
+        </div>
+        <button class="btn big shine" id="exportBtn" type="button">⬇️ نزّل الفيديو</button>
+        <div class="progress" id="prog" hidden><i id="progBar"></i><span id="progTxt"></span></div>
+        <p class="mu tiny center">التصدير يصير على جهازك. خلّ الصفحة مفتوحة لين يخلص.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- عرض الصورة مكبرة -->
+<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="الصورة">
+  <div class="lb"><img id="lbImg" alt=""><div class="lb-actions"><a class="btn" id="lbDl" download="pcf.png">⬇️ تنزيل</a><button class="btn ghost" id="lbClose" type="button">إغلاق</button></div></div>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script src="./pcf-config.js"></script>
+<script src="./motion.js"></script>
+<script src="./local-artwork.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
