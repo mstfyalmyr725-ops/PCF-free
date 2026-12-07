@@ -148,6 +148,35 @@
     if (!L) return;
     try { if (s) L.setItem('pcfs', JSON.stringify(s)); else L.removeItem('pcfs'); } catch (_) { toast('تعذّر حفظ جلسة الدخول على هذا الجهاز'); }
   };
+
+  // ---------- تسجيل الدخول عبر GitHub (Supabase OAuth) ----------
+  async function finishOAuth() {
+    const params = new URLSearchParams(location.hash.slice(1));
+    const access = params.get('access_token');
+    const refreshToken = params.get('refresh_token');
+    if (!access) return;
+    try {
+      const r = await fetch(SB + '/auth/v1/user', {
+        headers: { apikey: KEY, Authorization: 'Bearer ' + access }
+      });
+      if (!r.ok) throw new Error('oauth_user');
+      const u = await r.json();
+      const email = u.email || u.user_metadata?.email || (u.user_metadata?.user_name ? u.user_metadata.user_name + '@github.local' : 'github-user@pcf.local');
+      saveS({ access_token: access, refresh_token: refreshToken || '', email });
+      history.replaceState(null, '', location.pathname + location.search);
+      toast('تم تسجيل الدخول باستخدام GitHub');
+    } catch (_) {
+      history.replaceState(null, '', location.pathname + location.search);
+      toast('تعذّر إكمال دخول GitHub. تأكد من إعداد Supabase.');
+    }
+  }
+  function signInGithub() {
+    if (!KEY) return toast('إعداد Supabase غير مكتمل');
+    const redirect = location.origin + location.pathname;
+    location.href = SB + '/auth/v1/authorize?provider=github&flow_type=implicit&redirect_to=' + encodeURIComponent(redirect);
+  }
+  $('githubBtn').onclick = signInGithub;
+  finishOAuth();
   async function api(p, o = {}, auth = true) {
     if (!KEY) throw new Error('supabase_not_configured');
     const h = { apikey: KEY, 'Content-Type': 'application/json', ...(o.headers || {}) };
