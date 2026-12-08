@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">PCF — Pixel Creative Factory</title>
+  <desc id="desc">A modern creative studio logo combining a play button, a lens aperture, and the letters PCF.</desc>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="890" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17172F"/>
+      <stop offset="1" stop-color="#090B18"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="286" y1="218" x2="741" y2="683" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42E8D0"/>
+      <stop offset=".52" stop-color="#50A8FF"/>
+      <stop offset="1" stop-color="#A276FF"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="240" y1="590" x2="784" y2="759" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8D5F5"/>
+    </linearGradient>
+    <filter id="glow" x="180" y="130" width="664" height="664" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <circle cx="512" cy="421" r="255" fill="#11162A" stroke="#28314D" stroke-width="3"/>
+  <circle cx="512" cy="421" r="214" fill="none" stroke="url(#accent)" stroke-width="16" stroke-dasharray="1030 315" stroke-linecap="round" transform="rotate(-48 512 421)" filter="url(#glow)"/>
+  <path d="M512 207 592 253 592 345 512 391 432 345 432 253 512 207Z" fill="url(#accent)" opacity=".18" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M512 451 592 497 592 589 512 635 432 589 432 497 512 451Z" fill="url(#accent)" opacity=".13" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M326 329 406 375 406 467 326 513 246 467 246 375 326 329Z" fill="url(#accent)" opacity=".13" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M698 329 778 375 778 467 698 513 618 467 618 375 698 329Z" fill="url(#accent)" opacity=".13" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M486 348.5C486 337 499.2 330 509.2 336L596 388.5C605.8 394.4 605.8 408.6 596 414.5L509.2 467C499.2 473 486 466 486 454.5V348.5Z" fill="white"/>
+  <path d="M250 718V660H286C309 660 323 671 323 690C323 709 309 718 286 718H250ZM275 700H285C294 700 298 697 298 690C298 683 294 679 285 679H275V700Z" fill="url(#letters)"/>
+  <path d="M410 679H378C366 679 359 686 359 699C359 712 366 719 378 719H410V741H375C351 741 335 726 335 699C335 673 351 658 375 658H410V679Z" fill="url(#letters)"/>
+  <path d="M433 660H503V680H458V692H496V711H458V741H433V660Z" fill="url(#letters)"/>
+  <path d="M535 681H520V660H575V681H560V741H535V681Z" fill="url(#letters)"/>
+  <path d="M601 740V660H626L651 699L676 660H701V740H677V696L651 732L625 696V740H601Z" fill="url(#letters)"/>
+  <path d="M725 660H798V680H750V691H790V710H750V721H799V741H725V660Z" fill="url(#letters)"/>
+  <path d="M324 795H700" stroke="#34405F" stroke-width="3" stroke-linecap="round"/>
+  <text x="512" y="843" fill="#8490B1" font-family="Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="7" text-anchor="middle">CREATE • MOTION • IMAGINE</text>
+</svg>
+
